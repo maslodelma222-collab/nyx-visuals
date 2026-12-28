@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nyxvisuals",
+  "version": "1.0.0",
+  "name": "Nyx Visuals",
+  "description": "Client-side HUD and visual tweaks.",
+  "icon": "assets/nyxvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nyx.NyxVisuals"] },
+  "mixins": ["nyxvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
